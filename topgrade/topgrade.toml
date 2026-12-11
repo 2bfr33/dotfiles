@@ -1,0 +1,6 @@
+# Shared topgrade settings. %APPDATA%\topgrade.toml includes this file.
+# All options: run `topgrade --config-reference`.
+
+[commands]
+# topgrade only self-updates uv; this also upgrades tools installed with `uv tool install`.
+"uv tools" = "uv tool upgrade --all"
